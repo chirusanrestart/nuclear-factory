@@ -42,9 +42,9 @@
 - `tools/package_mod.py` creates `dist/Nucleardustry.zip` with `mod.hjson` at archive root.
 - `scripts/main.js` registers `nucleario`, `celula-nucleario`, `ore-nucleario`, `nucleario-refinery`, and `nucleario-reactor`.
 
-- [ ] **Step 1: Write tests for the metadata, content chain, sprite PNG format/dimensions, bundle keys, and ZIP root layout.**
-- [ ] **Step 2: Run `python3 -m unittest discover -s tests -v` and confirm the tests fail against the current mod.**
-- [ ] **Step 3: Implement the JavaScript content and add the required original pixel-art PNG assets.**
-- [ ] **Step 4: Implement `tools/package_mod.py` and update the metadata/README.**
-- [ ] **Step 5: Replace the obsolete Android/Gradle workflow with Node syntax validation, Python tests, ZIP packaging, and artifact upload.**
-- [ ] **Step 6: Run `node --check scripts/main.js`, `python3 -m unittest discover -s tests -v`, and `python3 tools/package_mod.py`; inspect the ZIP entries.**
+- [x] **Step 1: Write tests for the metadata, content chain, sprite PNG format/dimensions, bundle keys, and ZIP root layout.**
+- [x] **Step 2: Run `python3 -m unittest discover -s tests -v` and confirm the tests fail against the current mod.**
+- [x] **Step 3: Implement the JavaScript content and add the required original pixel-art PNG assets.**
+- [x] **Step 4: Implement `tools/package_mod.py` and update the metadata/README.**
+- [x] **Step 5: Replace the obsolete Android/Gradle workflow with Node syntax validation, Python tests, ZIP packaging, and artifact upload.**
+- [x] **Step 6: Run `node --check scripts/main.js`, `python3 -m unittest discover -s tests -v`, and `python3 tools/package_mod.py`; inspect the ZIP entries.**
