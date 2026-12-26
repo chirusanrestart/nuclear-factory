@@ -1,6 +1,6 @@
 name: nuclear-factory
-displayName: Nuclear Factory
+displayName: Nucleardustry
 author: ChiruSan
-description: Um mod simples de Mindustry feito em JavaScript.
-version: 1.0.0
+description: Expansão de fantasia industrial com recursos fictícios e geração de energia avançada.
+version: 1.1.0
 minGameVersion: 160.7

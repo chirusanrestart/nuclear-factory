@@ -1,0 +1,30 @@
+name: Validate and package Nucleardustry
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check Mindustry JavaScript syntax
+        run: node --check scripts/main.js
+      - name: Run mod structure and sprite tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Build installable ZIP
+        run: python3 tools/package_mod.py
+      - name: Upload installable mod
+        uses: actions/upload-artifact@v7
+        with:
+          name: Nucleardustry
+          path: dist/Nucleardustry.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
